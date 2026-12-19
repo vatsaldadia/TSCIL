@@ -161,3 +161,7 @@ cython_debug/
 data/raw_datasets
 data/saved
 debug.py
+
+
+# Mac
+*/.DS_Store
