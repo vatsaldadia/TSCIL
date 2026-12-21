@@ -165,3 +165,6 @@ debug.py
 
 # Mac
 */.DS_Store
+
+# results
+results/
