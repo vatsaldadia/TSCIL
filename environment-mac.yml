@@ -1,0 +1,38 @@
+name: tscl
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pytorch=1.13.1
+  - torchvision=0.14.1
+  - torchaudio=0.13.1
+  - numpy=1.23.5
+  - pandas=1.5.3
+  - scipy=1.8.1
+  - scikit-learn=1.0.2
+  - matplotlib-base=3.7.1
+  - seaborn=0.12.2
+  - ipython=8.8.0
+  - pot=0.8.2
+  - pillow=9.4.0
+  - pyyaml=6.0
+  - requests=2.28.1
+  - protobuf=3.20.3
+  - gitpython=3.1.31
+  - joblib=1.2.0
+  - pip:
+    - fastai==2.7.11
+    - imbalanced-learn==0.10.1
+    - matplotlib-venn==0.11.9
+    - numba==0.56.4
+    - pyts==0.12.0
+    - quadprog==0.1.11
+    - spacy==3.5.1
+    - sparse==0.14.0
+    - tabulate==0.9.0
+    - tensorboardx==2.6
+    - tqdm==4.65.0
+    - tsai==0.3.5
